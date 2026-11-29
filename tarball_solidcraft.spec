@@ -1,6 +1,6 @@
 
 Name:           solidcraft
-Version:        0.51.2
+Version:        0.52.0
 Release:        1%{?dist}
 Summary:        An open-source parametric 3D CAD application built in pure Rust
 

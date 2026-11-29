@@ -1,2 +1,3 @@
 
+build_goldendict-ng.spec
 tarball_solidcraft.spec
