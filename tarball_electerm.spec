@@ -1,7 +1,7 @@
 ### Update 26May: use tarball instead of rpm release.
 
 Name:           electerm
-Version:        5.20.0
+Version:        6.2.8
 Release:        1%{?dist}
 Summary:        Terminal and remote connection client
 
