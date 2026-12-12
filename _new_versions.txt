@@ -1,6 +1,5 @@
 
 tarball_electerm.spec
-rpm_desktop-plus.spec
-tarball_zotero.spec
+build_goldendict-ng.spec
 tarball_helium.spec
 tarball_solidcraft.spec
