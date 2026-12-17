@@ -75,6 +75,26 @@ fetch_zotero_version() {
     echo "$new_version"
 }
 
+fetch_ovito_version() {
+    local url="https://www.ovito.org/download_history/"
+    local html new_version
+
+    html=$(curl -fsSL "$url") || {
+        echo "Failed to fetch OVITO download history page" >&2
+        return 1
+    }
+
+    # Match the first "OVITO <major>.<minor>.<patch>" entry on the page
+    new_version=$(printf '%s\n' "$html" | sed -nE 's/.*OVITO[[:space:]]+([0-9]+\.[0-9]+\.[0-9]+).*/\1/p' | head -n1)
+
+    if [[ -z "$new_version" ]]; then
+        echo "Failed to extract OVITO version from download history" >&2
+        return 1
+    fi
+
+    printf '%s\n' "$new_version"
+}
+
 function update_spec_version() {
     local spec_file="$1"
     local new_version="$2"
@@ -152,6 +172,11 @@ update_spec_version "$spec_files" "$new_version" "$store_file"
 #####ANCHOR Zotero
 spec_files="tarball_zotero.spec"
 new_version=$(fetch_zotero_version)
+update_spec_version "$spec_files" "$new_version" "$store_file"
+
+#####ANCHOR Ovito
+spec_files="tarball_ovito.spec"
+new_version=$(fetch_ovito_version)
 update_spec_version "$spec_files" "$new_version" "$store_file"
 
 #####ANCHOR helium
