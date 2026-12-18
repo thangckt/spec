@@ -76,23 +76,32 @@ fetch_zotero_version() {
 }
 
 fetch_ovito_version() {
-    local url="https://www.ovito.org/download_history/"
-    local html new_version
+    local pages=(
+        "https://www.ovito.org/"
+        "https://www.ovito.org/download_history/"
+    )
+    local url html version
 
-    html=$(curl -fsSL "$url") || {
-        echo "Failed to fetch OVITO download history page" >&2
-        return 1
-    }
+    for url in "${pages[@]}"; do
+        html=$(curl -fsSL --connect-timeout 5 --max-time 15 "$url") || continue
 
-    # Match the first "OVITO <major>.<minor>.<patch>" entry on the page
-    new_version=$(printf '%s\n' "$html" | sed -nE 's/.*OVITO[[:space:]]+([0-9]+\.[0-9]+\.[0-9]+).*/\1/p' | head -n1)
+        version=$(printf '%s\n' "$html" | awk '
+            match($0, /OVITO[^0-9<]{0,40}[0-9]+\.[0-9]+\.[0-9]+/) {
+                s = substr($0, RSTART, RLENGTH)
+                if (match(s, /[0-9]+\.[0-9]+\.[0-9]+/)) {
+                    print substr(s, RSTART, RLENGTH)
+                    exit
+                }
+            }
+        ')
 
-    if [[ -z "$new_version" ]]; then
-        echo "Failed to extract OVITO version from download history" >&2
-        return 1
-    fi
+        if [[ -n "$version" ]]; then
+            printf '%s\n' "$version"
+            return 0
+        fi
+    done
 
-    printf '%s\n' "$new_version"
+    return 0
 }
 
 function update_spec_version() {
