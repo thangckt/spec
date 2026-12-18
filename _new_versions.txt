@@ -1,9 +1,1 @@
 
-tarball_electerm.spec
-rpm_desktop-plus.spec
-build_rssguard.spec
-runfile_freefilesync.spec
-tarball_zotero.spec
-tarball_helium.spec
-tarball_photosplice.spec
-tarball_solidcraft.spec
