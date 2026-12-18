@@ -77,15 +77,18 @@ fetch_zotero_version() {
 
 fetch_ovito_version() {
     local url="https://www.ovito.org/download_history/"
-    local html new_version
+    local html match new_version
 
     html=$(curl -fsSL "$url") || {
         echo "Failed to fetch OVITO download history page" >&2
         return 1
     }
 
-    # Match the first "OVITO <major>.<minor>.<patch>" entry on the page
-    new_version=$(printf '%s\n' "$html" | sed -nE 's/.*OVITO[[:space:]]+([0-9]+\.[0-9]+\.[0-9]+).*/\1/p' | head -n1)
+    match=$(printf '%s\n' "$html" |
+        grep -oE 'OVITO[^0-9<]{0,40}[0-9]+\.[0-9]+\.[0-9]+' |
+        head -n1)
+
+    new_version=$(printf '%s\n' "$match" | grep -oE '[0-9]+\.[0-9]+\.[0-9]+')
 
     if [[ -z "$new_version" ]]; then
         echo "Failed to extract OVITO version from download history" >&2
