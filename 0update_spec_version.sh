@@ -184,7 +184,7 @@ new_version=$(fetch_zotero_version)
 update_spec_version "$spec_files" "$new_version" "$store_file"
 
 #####ANCHOR Ovito
-spec_files="tarball_ovito.spec"
+spec_files="tarball_ovito-basic.spec"
 new_version=$(fetch_ovito_version)
 update_spec_version "$spec_files" "$new_version" "$store_file"
 

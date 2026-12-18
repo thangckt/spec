@@ -1,8 +1,8 @@
 ### From Ovito 3.17.2, Ovito stop sharing source code, therefore must download prebuilt binary
 
 
-Name:           ovito
-Version:        3.18.0
+Name:           ovito-basic
+Version:        3.8.0
 Release:        1%{?dist}
 Summary:        OVITO - Open Visualization Tool (GUI)
 
@@ -38,7 +38,7 @@ ln -sf %{_libexecdir}/ovito/bin/ovito %{buildroot}%{_bindir}/ovito
 ### Create desktop file
 cat > ovito.desktop << 'EOF'
 [Desktop Entry]
-Name=OVITO
+Name=OVITO Basic
 GenericName=Scientific Visualization Tool
 # Exec=env QT_QPA_PLATFORM=xcb ovito
 Exec=env ovito
