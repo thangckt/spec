@@ -2,7 +2,7 @@
 
 
 Name:           ovito
-Version:        10.0.8
+Version:        1.0.8
 Release:        1%{?dist}
 Summary:        OVITO - Open Visualization Tool (GUI)
 
