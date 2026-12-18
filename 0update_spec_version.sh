@@ -93,7 +93,7 @@ fetch_ovito_version() {
                     exit
                 }
             }
-        ')
+        ' 2>/dev/null)
 
         if [[ -n "$version" ]]; then
             printf '%s\n' "$version"
