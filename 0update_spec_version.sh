@@ -85,15 +85,15 @@ fetch_ovito_version() {
     for url in "${pages[@]}"; do
         html=$(curl -fsSL --connect-timeout 5 --max-time 15 "$url") || continue
 
-        version=$(printf '%s\n' "$html" | awk '
-            match($0, /OVITO[^0-9<]{0,40}[0-9]+\.[0-9]+\.[0-9]+/) {
+        version=$(awk '
+            !found && match($0, /OVITO[^0-9<]{0,40}[0-9]+\.[0-9]+\.[0-9]+/) {
                 s = substr($0, RSTART, RLENGTH)
                 if (match(s, /[0-9]+\.[0-9]+\.[0-9]+/)) {
                     print substr(s, RSTART, RLENGTH)
-                    exit
+                    found = 1
                 }
             }
-        ' 2>/dev/null)
+        ' <<<"$html" 2>/dev/null)
 
         if [[ -n "$version" ]]; then
             printf '%s\n' "$version"
