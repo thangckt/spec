@@ -9,7 +9,7 @@ Summary:        OVITO - Open Visualization Tool (GUI)
 License:        MIT
 URL:            https://gitlab.com/stuko/ovito
 Source0:        https://www.ovito.org/download/master/ovito-basic-%{version}-x86_64.tar.xz
-Source1:        %{url}/-/raw/master/doc/manual/images/team/ovito_logo_128.png
+Source1:        https://www.ovito.org/_astro/ovito_logo_256.BAk4uGrH.png
 
 
 %global debug_package %{nil}
