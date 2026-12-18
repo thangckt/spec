@@ -1,2 +1,2 @@
 
-tarball_ovito.spec
+tarball_ovito-basic.spec
