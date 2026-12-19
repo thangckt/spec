@@ -1,2 +1,4 @@
 
-tarball_ovito-basic.spec
+rpm_desktop-plus.spec
+tarball_helium.spec
+tarball_photosplice.spec
