@@ -1,6 +1,6 @@
 
 Name:           flectar-mail
-Version:        0.1.0-alpha.7
+Version:        0.1.0-beta.1
 Release:        1%{?dist}
 Summary:        A modern RSS reader
 
