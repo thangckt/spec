@@ -1,12 +1,14 @@
 
+%global subversion beta.1
+
 Name:           flectar-mail
-Version:        0.1.0-beta.1
+Version:        0.1.0
 Release:        1%{?dist}
 Summary:        A modern RSS reader
 
 License:        GNU-v3
 URL:            https://github.com/flectar/mail
-Source0:        %{url}/releases/download/v%{version}/flectar-mail-%{version}-linux-x64.rpm
+Source0:        %{url}/releases/download/v%{version}-%{subversion}/flectar-mail-%{version}-%{subversion}-linux-x64.rpm
 
 
 %define debug_package %{nil}
