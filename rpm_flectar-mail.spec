@@ -33,6 +33,7 @@ rpm2cpio %{SOURCE0} | cpio -idmv -D %{buildroot}
 
 %files
 %{_bindir}/flectar-mail
+%{_libdir}/flectar-mail/
 %{_datadir}/applications/com.flectar.mail.desktop
 %{_datadir}/icons/hicolor/*/apps/com.flectar.mail.png
 %{_datadir}/icons/hicolor/*/apps/com.flectar.mail.svg
