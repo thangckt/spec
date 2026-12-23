@@ -200,15 +200,16 @@ spec_files="tarball_solidcraft.spec"
 new_version=$(fetch_github_version "$repo_url")
 update_spec_version "$spec_files" "$new_version" "$store_file"
 
+#####ANCHOR helium
+repo_url="https://github.com/imputnet/helium-linux"
+spec_files="tarball_helium.spec"
+new_version=$(fetch_github_version "$repo_url")
+update_spec_version "$spec_files" "$new_version" "$store_file"
+
 #####!SECTION
 
 #################################################################
 #####SECTION: Retired
-#####ANCHOR helium
-# repo_url="https://github.com/imputnet/helium-linux"
-# spec_files="tarball_helium.spec"
-# new_version=$(fetch_github_version "$repo_url")
-# update_spec_version "$spec_files" "$new_version" "$store_file"
 
 #####ANCHOR Ovito
 # repo_url="https://gitlab.com/stuko/ovito"
