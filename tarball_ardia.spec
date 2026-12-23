@@ -18,7 +18,7 @@ Requires:       vulkan-loader
 An open-source Chromium browser with a collapsible sidebar, split views and built-in uBlock Origin.
 
 %prep
-%autosetup -n Ardia-%{version}-linux-x64
+%autosetup -n ardia
 
 %build
 # Pre-compiled binary distribution.
