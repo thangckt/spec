@@ -8,8 +8,8 @@ Summary:        A modern RSS reader
 
 License:        GNU-v3
 URL:            https://github.com/flectar/mail
-Source0:        %{url}/releases/download/v%{version}-%{subversion}/flectar-mail-%{version}-%{subversion}-linux-x64.rpm
-
+#ource0:        %{url}/releases/download/v%{version}-%{subversion}/flectar-mail-%{version}-%{subversion}-linux-x64.rpm
+Source0:        %{url}/releases/download/v%{version}/flectar-mail-%{version}-linux-x64.rpm
 
 %define debug_package %{nil}
 %define __strip /bin/true
