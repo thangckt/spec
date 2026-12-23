@@ -206,6 +206,12 @@ spec_files="tarball_helium.spec"
 new_version=$(fetch_github_version "$repo_url")
 update_spec_version "$spec_files" "$new_version" "$store_file"
 
+#####ANCHOR flectar-mail
+repo_url="https://github.com/flectar/mail"
+spec_files="rpm_flectar-mail.spec"
+new_version=$(fetch_github_version "$repo_url")
+update_spec_version "$spec_files" "$new_version" "$store_file"
+
 #####!SECTION
 
 #################################################################
