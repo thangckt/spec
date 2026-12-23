@@ -30,7 +30,7 @@ cp -rp * %{buildroot}%{_libexecdir}/ardia/
 
 ### Create symlink for main executable (wrapper existed)
 mkdir -p %{buildroot}%{_bindir}
-ln -sf %{_libexecdir}/ardia/ardia %{buildroot}%{_bindir}/ardia
+ln -sf %{_libexecdir}/ardia/bin/ardia %{buildroot}%{_bindir}/ardia
 
 ### Create desktop file (replace the existing one in the tarball)
 ### Must name 'org.chromium.Chromium.desktop' to avoid duplicate running apps
