@@ -28,6 +28,9 @@ Zotero is a free, easy-to-use tool to help you collect, organize, cite, and shar
 # Nothing to build - this is a binary package
 
 %install
+### Disable the RPATH QA check (avoid using: chrpath, patchelf)
+export QA_RPATHS=$((0x0001|0x0002))
+
 ### Install whole zotero package under /usr/libexec/zotero
 mkdir -p %{buildroot}%{_libexecdir}/zotero
 cp -rp * %{buildroot}%{_libexecdir}/zotero/
