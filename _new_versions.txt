@@ -1,2 +1,2 @@
 
-tarball_zotero.spec
+rpm_flectar-mail.spec
