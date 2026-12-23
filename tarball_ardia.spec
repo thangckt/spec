@@ -61,7 +61,7 @@ desktop-file-validate org.chromium.Chromium.desktop
 install -Dpm644 org.chromium.Chromium.desktop %{buildroot}%{_datadir}/applications/org.chromium.Chromium.desktop
 
 ### Copy icon
-install -Dpm644 product_logo_256.png %{buildroot}%{_datadir}/icons/hicolor/256x256/apps/ardia.png
+install -Dpm644 share/icons/hicolor/256x256/apps/ardia.png %{buildroot}%{_datadir}/icons/hicolor/256x256/apps/ardia.png
 
 %files
 %{_bindir}/ardia
