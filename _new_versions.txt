@@ -1,1 +1,3 @@
 
+tarball_solidcraft.spec
+rpm_flectar-mail.spec

@@ -2,7 +2,7 @@
 %global subversion beta.1
 
 Name:           flectar-mail
-Version:        0.1.0-beta.1
+Version:        0.1.0-beta.2
 Release:        1%{?dist}
 Summary:        A modern RSS reader
 
