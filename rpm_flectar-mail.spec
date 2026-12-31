@@ -1,21 +1,27 @@
 
-%global subversion beta.1
+%global subversion beta.2
 
 Name:           flectar-mail
+<<<<<<< Updated upstream
 Version:        0.1.0-beta.2
+=======
+Version:        0.1.0
+>>>>>>> Stashed changes
 Release:        1%{?dist}
-Summary:        A modern RSS reader
+Summary:        Built from the ground up for speed
 
 License:        GNU-v3
 URL:            https://github.com/flectar/mail
-#ource0:        %{url}/releases/download/v%{version}-%{subversion}/flectar-mail-%{version}-%{subversion}-linux-x64.rpm
-Source0:        %{url}/releases/download/v%{version}/flectar-mail-%{version}-linux-x64.rpm
+Source0:        %{url}/releases/download/v%{version}-%{subversion}/flectar-mail-%{version}-%{subversion}-linux-x64.rpm
+#ource0:        %{url}/releases/download/v%{version}/flectar-mail-%{version}-linux-x64.rpm
+
+
 
 %define debug_package %{nil}
 %define __strip /bin/true
 
 %description
-A modern RSS reader that is actually fast and actually small.
+Flectar Mail is a lightweight, native home for your email, calendars, and contacts.
 
 %prep
 # Nothing to build
