@@ -2,11 +2,7 @@
 %global subversion beta.2
 
 Name:           flectar-mail
-<<<<<<< Updated upstream
-Version:        0.1.0-beta.2
-=======
 Version:        0.1.0
->>>>>>> Stashed changes
 Release:        1%{?dist}
 Summary:        Built from the ground up for speed
 
