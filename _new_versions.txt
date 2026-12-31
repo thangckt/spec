@@ -1,3 +1,6 @@
 
+tarball_electerm.spec
+tarball_zotero.spec
+tarball_ovito-basic.spec
 tarball_photosplice.spec
 tarball_solidcraft.spec

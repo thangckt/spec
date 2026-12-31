@@ -2,7 +2,7 @@
 
 
 Name:           ovito-basic
-Version:        3.18.0
+Version:        3.18.1
 Release:        1%{?dist}
 Summary:        OVITO - Open Visualization Tool (GUI)
 

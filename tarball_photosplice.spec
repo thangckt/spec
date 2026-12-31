@@ -1,6 +1,6 @@
 
 Name:           photosplice
-Version:        0.9.32
+Version:        0.9.33
 Release:        1%{?dist}
 Summary:        A desktop image editor faithfully replicating classic Adobe Photoshop
 
